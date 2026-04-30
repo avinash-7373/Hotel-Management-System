@@ -1,0 +1,957 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.food-munch-logo {
+    width: 95px;
+    height: 70px;
+}
+
+#navItem1 {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+#navItem2 {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+#navItem3 {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+#navItem4 {
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+
+.bg-container {
+    background-image: url("https://imglink.cc/cdn/bWgBCg9oBY.jpg");
+    height: 100vh;
+    background-size: cover;
+
+}
+
+.banner-heading {
+    margin-bottom: 100px;
+    position: relative;
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    letter-spacing: 3px;
+    background: rgba(0, 0, 0, 0.9);
+
+    color: #ffb6b9;
+    /* soft pink (match ho raha hai image se) */
+
+
+    padding: 15px 40px;
+    border-radius: 6px;
+
+    text-transform: uppercase;
+}
+
+
+.banner-caption {
+
+
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    font-size: 40px;
+    border-color: white;
+
+    color: white;
+    background: rgba(0, 0, 0, 0.7);
+    letter-spacing: 2px;
+    margin-top: 25px;
+
+}
+
+
+
+
+:root {
+    --gold: #d4af37;
+    --dark: #0b0b0b;
+    --white: #ffffff;
+    --glass: rgba(255, 255, 255, 0.08);
+    --shadow: rgba(0, 0, 0, 0.6);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f5f5;
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ================================
+   Preloader
+================================= */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.loader {
+    border: 6px solid var(--glass);
+    border-top: 6px solid var(--gold);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1.2s linear infinite;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ================================
+   Navbar
+================================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    transition: background 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: rgba(0, 0, 0, 0.85);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--gold);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: var(--white);
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: var(--gold);
+}
+
+.book-btn {
+    text-align: center;
+    width: 350px;
+    /* जितना लंबा चाहिए */
+    height: 70px;
+    border-color: black;
+    font-size: 28px;
+    background: #e1e5eb;
+    color: var(--dark);
+
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 70px #000;
+}
+
+/* ================================
+   Hero Section
+================================= */
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    top: 40%;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    color: var(--gold);
+    animation: fadeInDown 2s ease forwards;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================================
+   Sections
+================================= */
+.section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.section-title {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--gold);
+    margin: 10px auto;
+}
+
+/* ================================
+   About Section
+================================= */
+
+
+.about-text {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.about-paragraph {
+
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 700;
+
+}
+
+.about-content {
+
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: left;
+}
+
+.about-content img {
+    border-radius: 15px;
+    box-shadow: 0 0 20px var(--shadow);
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    transition: transform 0.3s ease;
+    width: 30%;
+    border-radius: 15px;
+    box-shadow: 0 0 20px var(--shadow);
+}
+
+.about-content .text {
+    max-width: 500px;
+    text-align: left;
+}
+
+/* ================================
+   Rooms Section
+================================= */
+/* Hide checkboxes */
+input[type="checkbox"] {
+    display: none;
+}
+
+/* Cards */
+.room-cards {
+
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.room-card {
+    text-align: center;
+    background: #ffffff;
+    /* pure white */
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    /* strong shadow */
+    padding: 20px;
+    width: 300px;
+    transition: transform 0.3s ease;
+
+}
+
+
+
+
+.room-name {
+    margin-top: 13px;
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+
+}
+
+
+.price {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+
+.room-card:hover {
+    display: block;
+    transform: translateY(-10px);
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+
+}
+
+/* Button */
+.details-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: 1px solid #ffb6b9;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-family: "Roboto";
+    font-size: 20px;
+}
+
+/* Overlay */
+/* Overlay FIX */
+.overlay {
+    display: none;
+    /* sirf ye hi rahega */
+    position: fixed;
+    z-index: 99999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.7);
+
+    justify-content: center;
+    align-items: center;
+}
+
+/* Show popup */
+#room1:checked~label[for="room1"],
+#room2:checked~label[for="room2"],
+#room3:checked~label[for="room3"] {
+    display: flex;
+
+}
+
+.photo {
+    width: 100%;
+    border-radius: 10px;
+
+
+}
+
+.Deluxe {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.dicri {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 21px;
+    font-weight: 700;
+}
+
+
+.high {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+.list {
+    list-style: none;
+    /* dots hata dega */
+    padding-left: 0;
+    /* left gap bhi remove */
+    list-style-position: inside;
+    /* dot text ke paas aayega */
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 17px;
+    font-weight: 700;
+
+
+
+}
+
+.lii {
+    margin-bottom: 5px;
+}
+
+
+.rating {
+
+    color: #183b56;
+}
+
+/* Popup */
+.popup {
+    position: relative;
+    z-index: 100000;
+    background: #ffffff;
+    color: #000000;
+    width: 300px;
+    margin: 120px auto;
+
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+.wcu-section {
+    background-color: #f9fbfe;
+}
+
+.wcu-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.wcu-section-description {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.wcu-card {
+
+
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    width: 280px;
+
+    transform: translateY(-10px);
+
+
+    transform: translateY(-8px);
+    transition: 0.3s;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    background-color: white;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #e5eaf4;
+    border-radius: 16px;
+}
+
+.room-card:hover {
+    transform: translateY(-10px);
+}
+
+
+.wcu-card-image {
+    width: 87px;
+    height: 90px;
+}
+
+.wcu-card-title {
+
+    font-size: 26px;
+}
+
+
+.wcu-card-title {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+
+
+
+
+}
+
+
+.wcu-card-description {
+
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 15px;
+    font-weight: 700;
+
+
+}
+
+
+
+
+/* Default checkbox hide */
+input[type="checkbox"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #555;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* Tick aane par */
+input[type="checkbox"]:checked {
+    background-color: #4CAF50;
+    border-color: #4CAF50;
+}
+
+/* Tick mark */
+input[type="checkbox"]:checked::after {
+    content: "✔";
+    color: white;
+    font-size: 14px;
+    position: absolute;
+    top: 0;
+    left: 4px;
+}
+
+
+
+
+
+
+
+.offers {
+    color: #323f4b;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.explore-menu-section {
+    background-color: white;
+}
+
+.menu-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.menu-item-image {
+    border-radius: 16px;
+}
+
+.menu-card-title {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 24px;
+}
+
+
+
+/* Checkbox styling */
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+/* Text color black */
+label {
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+
+
+/* Default checkbox hide */
+input[type="checkbox"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #555;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* Tick aane par */
+input[type="checkbox"]:checked {
+    background-color: #4CAF50;
+    border-color: #4CAF50;
+}
+
+/* Tick mark */
+input[type="checkbox"]:checked::after {
+    content: "✔";
+    color: white;
+    font-size: 14px;
+    position: absolute;
+    top: 0;
+    left: 4px;
+}
+
+
+
+
+
+
+
+
+
+.menu-item-card {
+    border-radius: 16px;
+}
+
+.healthy-food-section {
+    background-color: #f9fbfe;
+}
+
+.healthy-food-section-img {
+    width: 270px;
+}
+
+.healthy-food-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.healthy-food-section-description {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.delivery-and-payment-section {
+    background-color: white;
+}
+
+.delivery-and-payment-section-img {
+    width: 270px;
+}
+
+.delivery-and-payment-section-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.delivery-and-payment-section-description {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.payment-card-img {
+    width: 50px;
+    height: 50px;
+    margin-right: 28px;
+}
+
+
+
+/* ================================
+   Services Section
+================================= */
+.service-icons {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.service {
+
+    background: var(--glass);
+    padding: 20px;
+    border-radius: 15px;
+    width: 150px;
+    transition: transform 0.3s ease;
+}
+
+.service:hover {
+    transform: scale(1.1);
+}
+
+.service p {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ================================
+   Gallery Section
+================================= */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columns fix */
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.gallery-item {
+    width: 100%;
+    height: 200px;
+    /* same height for all */
+    object-fit: cover;
+    /* image stretch ना हो */
+
+    border-radius: 12px;
+    cursor: pointer;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    /* shadow */
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+    /* hover shadow */
+}
+
+/* ================================
+   Testimonials Section
+================================= */
+.testimonial-slider {
+    position: relative;
+}
+
+.testimonial {
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.testimonial.active {
+    opacity: 1;
+}
+
+.testimonial p {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.testimonial h4 {
+    margin-top: 10px;
+    color: var(--gold);
+}
+
+/* ================================
+   Booking Section
+================================= */
+
+
+#bookingForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: auto;
+
+    border: 2px solid black;
+    padding: 25px;
+    border-radius: 12px;
+    background: #fff;
+}
+
+/* 🔥 FIX: select bhi add kiya */
+#bookingForm input,
+#bookingForm select,
+#bookingForm button {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid black;
+
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 700;
+    color: #183b56;
+
+    background: white;
+
+    /* ❌ duplicate hata diya */
+    /* padding: 25px; */
+    /* border-radius: 15px; */
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* optional glass effect */
+#bookingForm input,
+#bookingForm select {
+    background: #f9f9f9;
+}
+
+#bookingForm button {
+    background: #d4af37;
+    /* gold */
+    color: #183b56;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#bookingForm button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px black;
+}
+
+/* ================================
+   Contact Section
+================================= */
+.contact-info {
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-info {
+
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+.contact-info iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    margin-top: 20px;
+    border-radius: 10px;
+
+}
+
+/* ================================
+   Footer
+================================= */
+.footer {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    text-align: center;
+}
+
+.footer .social-icons a {
+    margin: 0 10px;
+    color: var(--gold);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer .social-icons a:hover {
+    color: var(--white);
+}
+
+/* ================================
+   Back to Top
+================================= */
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--gold);
+    color: var(--dark);
+    border: none;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    transition: transform 0.3s ease;
+}
